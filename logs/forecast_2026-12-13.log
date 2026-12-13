@@ -1,0 +1,214 @@
+2026-12-13 10:06:06,508 [INFO] run_daily: === INCOIS Forecast Run | date=2026-12-13 | mode=bootstrap | regions=EAS,BoB,WAS ===
+2026-12-13 10:06:06,508 [INFO] run_daily: [EAS] Bootstrapping 9 historical days prior to 2026-12-13...
+2026-12-13 10:06:06,509 [INFO] ingest: Downloading thetao (thetao) for EAS [2026-12-04 to 2026-12-04]...
+2026-12-13 10:06:06,509 [ERROR] run_daily: [EAS] Region failed: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:06 IST).
+Traceback (most recent call last):
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 254, in main
+    bootstrap_region(
+    ~~~~~~~~~~~~~~~~^
+        target_date=args.date,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        log=log,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 83, in bootstrap_region
+    ingest_region(
+    ~~~~~~~~~~~~~^
+        target_date=hist_str,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        wait_sec=wait_sec,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 161, in ingest_region
+    subset_with_retry(subset_kwargs, retries=retries, wait_sec=wait_sec)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 56, in subset_with_retry
+    _ensure_release_time()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 30, in _ensure_release_time
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:06 IST).
+2026-12-13 10:06:06,511 [INFO] run_daily: [BoB] Bootstrapping 9 historical days prior to 2026-12-13...
+2026-12-13 10:06:06,511 [INFO] ingest: Downloading thetao (thetao) for BoB [2026-12-04 to 2026-12-04]...
+2026-12-13 10:06:06,511 [ERROR] run_daily: [BoB] Region failed: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:06 IST).
+Traceback (most recent call last):
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 254, in main
+    bootstrap_region(
+    ~~~~~~~~~~~~~~~~^
+        target_date=args.date,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        log=log,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 83, in bootstrap_region
+    ingest_region(
+    ~~~~~~~~~~~~~^
+        target_date=hist_str,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        wait_sec=wait_sec,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 161, in ingest_region
+    subset_with_retry(subset_kwargs, retries=retries, wait_sec=wait_sec)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 56, in subset_with_retry
+    _ensure_release_time()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 30, in _ensure_release_time
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:06 IST).
+2026-12-13 10:06:06,512 [INFO] run_daily: [WAS] Bootstrapping 9 historical days prior to 2026-12-13...
+2026-12-13 10:06:06,513 [INFO] ingest: Downloading thetao (thetao) for WAS [2026-12-04 to 2026-12-04]...
+2026-12-13 10:06:06,513 [ERROR] run_daily: [WAS] Region failed: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:06 IST).
+Traceback (most recent call last):
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 254, in main
+    bootstrap_region(
+    ~~~~~~~~~~~~~~~~^
+        target_date=args.date,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        log=log,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 83, in bootstrap_region
+    ingest_region(
+    ~~~~~~~~~~~~~^
+        target_date=hist_str,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        wait_sec=wait_sec,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 161, in ingest_region
+    subset_with_retry(subset_kwargs, retries=retries, wait_sec=wait_sec)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 56, in subset_with_retry
+    _ensure_release_time()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 30, in _ensure_release_time
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:06 IST).
+2026-12-13 10:06:06,514 [ERROR] run_daily: Completed with failures in regions: ['EAS', 'BoB', 'WAS']
+2026-12-13 10:06:10,073 [INFO] run_daily: === INCOIS Forecast Run | date=2026-12-13 | mode=bootstrap | regions=EAS,BoB,WAS ===
+2026-12-13 10:06:10,074 [INFO] run_daily: [EAS] Bootstrapping 9 historical days prior to 2026-12-13...
+2026-12-13 10:06:10,074 [INFO] ingest: Downloading thetao (thetao) for EAS [2026-12-04 to 2026-12-04]...
+2026-12-13 10:06:10,074 [ERROR] run_daily: [EAS] Region failed: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:10 IST).
+Traceback (most recent call last):
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 254, in main
+    bootstrap_region(
+    ~~~~~~~~~~~~~~~~^
+        target_date=args.date,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        log=log,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 83, in bootstrap_region
+    ingest_region(
+    ~~~~~~~~~~~~~^
+        target_date=hist_str,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        wait_sec=wait_sec,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 161, in ingest_region
+    subset_with_retry(subset_kwargs, retries=retries, wait_sec=wait_sec)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 56, in subset_with_retry
+    _ensure_release_time()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 30, in _ensure_release_time
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:10 IST).
+2026-12-13 10:06:10,076 [INFO] run_daily: [BoB] Bootstrapping 9 historical days prior to 2026-12-13...
+2026-12-13 10:06:10,076 [INFO] ingest: Downloading thetao (thetao) for BoB [2026-12-04 to 2026-12-04]...
+2026-12-13 10:06:10,076 [ERROR] run_daily: [BoB] Region failed: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:10 IST).
+Traceback (most recent call last):
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 254, in main
+    bootstrap_region(
+    ~~~~~~~~~~~~~~~~^
+        target_date=args.date,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        log=log,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 83, in bootstrap_region
+    ingest_region(
+    ~~~~~~~~~~~~~^
+        target_date=hist_str,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        wait_sec=wait_sec,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 161, in ingest_region
+    subset_with_retry(subset_kwargs, retries=retries, wait_sec=wait_sec)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 56, in subset_with_retry
+    _ensure_release_time()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 30, in _ensure_release_time
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:10 IST).
+2026-12-13 10:06:10,077 [INFO] run_daily: [WAS] Bootstrapping 9 historical days prior to 2026-12-13...
+2026-12-13 10:06:10,077 [INFO] ingest: Downloading thetao (thetao) for WAS [2026-12-04 to 2026-12-04]...
+2026-12-13 10:06:10,078 [ERROR] run_daily: [WAS] Region failed: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:10 IST).
+Traceback (most recent call last):
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 254, in main
+    bootstrap_region(
+    ~~~~~~~~~~~~~~~~^
+        target_date=args.date,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        log=log,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\run_daily.py", line 83, in bootstrap_region
+    ingest_region(
+    ~~~~~~~~~~~~~^
+        target_date=hist_str,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        wait_sec=wait_sec,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 161, in ingest_region
+    subset_with_retry(subset_kwargs, retries=retries, wait_sec=wait_sec)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 56, in subset_with_retry
+    _ensure_release_time()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\parth\Documents\incois-forecast\src\ingest.py", line 30, in _ensure_release_time
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Copernicus downloads are unavailable before 17:30 IST each day (current time: 2026-12-13 15:36:10 IST).
+2026-12-13 10:06:10,078 [ERROR] run_daily: Completed with failures in regions: ['EAS', 'BoB', 'WAS']
