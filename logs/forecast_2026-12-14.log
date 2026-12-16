@@ -1,0 +1,154 @@
+2026-12-14 12:02:06,220 [INFO] run_daily: === INCOIS Forecast Run | date=2026-12-14 | mode=bootstrap | regions=EAS,BoB,WAS ===
+2026-12-14 12:02:06,221 [INFO] run_daily: [EAS] Bootstrapping 9 historical days prior to 2026-12-14...
+2026-12-14 12:02:06,582 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-05
+2026-12-14 12:02:06,872 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-06
+2026-12-14 12:02:07,149 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-07
+2026-12-14 12:02:07,446 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-08
+2026-12-14 12:02:07,732 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-09
+2026-12-14 12:02:08,007 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-10
+2026-12-14 12:02:08,284 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-11
+2026-12-14 12:02:08,554 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-12
+2026-12-14 12:02:08,833 [INFO] run_daily: [EAS] State snapshot already exists, skipping 2026-12-13
+2026-12-14 12:02:08,833 [INFO] run_daily: [BoB] Bootstrapping 9 historical days prior to 2026-12-14...
+2026-12-14 12:02:09,115 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-05
+2026-12-14 12:02:09,390 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-06
+2026-12-14 12:02:09,664 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-07
+2026-12-14 12:02:09,936 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-08
+2026-12-14 12:02:10,210 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-09
+2026-12-14 12:02:10,485 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-10
+2026-12-14 12:02:10,759 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-11
+2026-12-14 12:02:11,029 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-12
+2026-12-14 12:02:11,304 [INFO] run_daily: [BoB] State snapshot already exists, skipping 2026-12-13
+2026-12-14 12:02:11,305 [INFO] run_daily: [WAS] Bootstrapping 9 historical days prior to 2026-12-14...
+2026-12-14 12:02:11,590 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-05
+2026-12-14 12:02:11,878 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-06
+2026-12-14 12:02:12,152 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-07
+2026-12-14 12:02:12,426 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-08
+2026-12-14 12:02:12,810 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-09
+2026-12-14 12:02:13,143 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-10
+2026-12-14 12:02:13,495 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-11
+2026-12-14 12:02:13,796 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-12
+2026-12-14 12:02:14,192 [INFO] run_daily: [WAS] State snapshot already exists, skipping 2026-12-13
+2026-12-14 12:02:14,192 [INFO] run_daily: All regions completed successfully.
+2026-12-14 12:02:16,309 [INFO] run_daily: === INCOIS Forecast Run | date=2026-12-14 | mode=daily | regions=EAS,BoB,WAS ===
+2026-12-14 12:02:16,310 [INFO] ingest: Downloading thetao (thetao) for EAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:02:16,311 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:02:20,400 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:02:20,400 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:02:20,401 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:02:39,868 [INFO] copernicusmarine: Total size of the download: 607.99 KB.
+2026-12-14 12:02:40,023 [INFO] ingest: Downloading so (so) for EAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:02:40,023 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:02:43,947 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:02:43,948 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:02:43,949 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:02:57,054 [INFO] copernicusmarine: Total size of the download: 607.99 KB.
+2026-12-14 12:02:57,155 [INFO] ingest: Downloading cur (uo,vo) for EAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:02:57,155 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:03:04,347 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:03:04,347 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:03:04,348 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:03:38,032 [INFO] copernicusmarine: Total size of the download: 1.17 MB.
+2026-12-14 12:03:38,155 [INFO] ingest: Downloading mld (mlotst) for EAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:03:38,156 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:03:42,211 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:03:42,211 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:04:05,370 [INFO] copernicusmarine: Total size of the download: 607.98 KB.
+2026-12-14 12:04:05,461 [INFO] ingest: Merging 4 sub-datasets into raw_EAS_20261214.nc...
+2026-12-14 12:04:05,844 [INFO] ingest: Saved merged raw file: C:\Users\parth\Documents\incois-forecast\data\raw\EAS\raw_EAS_20261214.nc
+2026-12-14 12:04:05,844 [INFO] preprocess: Preprocessing raw_EAS_20261214.nc for EAS...
+2026-12-14 12:04:08,758 [INFO] preprocess: Saved daily state snapshot (T=2026-12-14): C:\Users\parth\Documents\incois-forecast\data\state\EAS\state_20261214.nc
+2026-12-14 12:04:09,793 [INFO] preprocess: Saved preprocessed NetCDF: C:\Users\parth\Documents\incois-forecast\data\preprocessed\EAS\preprocessed_EAS_20261214.nc
+2026-12-14 12:04:09,808 [INFO] features: Building inference features for EAS (preprocessed_EAS_20261214.nc)...
+2026-12-14 12:04:10,283 [INFO] features: Valid feature cells for EAS: 8322 / 12879 total (per lead T+1..T+3: [2774, 2774, 2774])
+2026-12-14 12:04:10,326 [INFO] features: Saved feature cube: C:\Users\parth\Documents\incois-forecast\data\features\EAS\features_EAS_20261214.nc
+2026-12-14 12:04:10,328 [INFO] infer: Running quantile inference for EAS (features_EAS_20261214.nc)...
+2026-12-14 12:04:14,933 [INFO] infer: Resolved 33 quantile crossings (0.40% of 8322 cells) via np.sort.
+2026-12-14 12:04:14,938 [INFO] infer:   EAS q10 log10(CHL): min=-1.1038, median=-0.6526, max=0.7857
+2026-12-14 12:04:14,938 [INFO] infer:   EAS q50 log10(CHL): min=-1.0122, median=-0.4293, max=0.8826
+2026-12-14 12:04:14,939 [INFO] infer:   EAS q90 log10(CHL): min=-0.9661, median=-0.0653, max=1.8845
+2026-12-14 12:04:14,959 [INFO] infer: Saved forecast NetCDF: C:\Users\parth\Documents\incois-forecast\data\forecasts\EAS\forecast_EAS_20261214.nc
+2026-12-14 12:04:14,964 [INFO] ingest: Pruned old raw artifact: C:\Users\parth\Documents\incois-forecast\data\raw\EAS\parts_20261209
+2026-12-14 12:04:14,965 [INFO] ingest: Pruned old raw artifact: C:\Users\parth\Documents\incois-forecast\data\raw\EAS\raw_EAS_20261209.nc
+2026-12-14 12:04:14,967 [INFO] run_daily: [EAS] Completed daily forecast: C:\Users\parth\Documents\incois-forecast\data\forecasts\EAS\forecast_EAS_20261214.nc
+2026-12-14 12:04:14,968 [INFO] ingest: Downloading thetao (thetao) for BoB [2026-12-14 to 2026-12-17]...
+2026-12-14 12:04:14,968 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:04:19,681 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:04:19,682 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:04:19,682 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:04:33,478 [INFO] copernicusmarine: Total size of the download: 916.13 KB.
+2026-12-14 12:04:33,596 [INFO] ingest: Downloading so (so) for BoB [2026-12-14 to 2026-12-17]...
+2026-12-14 12:04:33,597 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:04:38,021 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:04:38,022 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:04:38,022 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:04:51,068 [INFO] copernicusmarine: Total size of the download: 916.13 KB.
+2026-12-14 12:04:51,198 [INFO] ingest: Downloading cur (uo,vo) for BoB [2026-12-14 to 2026-12-17]...
+2026-12-14 12:04:51,198 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:04:55,621 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:04:55,621 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:04:55,621 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:05:20,370 [INFO] copernicusmarine: Total size of the download: 1.77 MB.
+2026-12-14 12:05:20,522 [INFO] ingest: Downloading mld (mlotst) for BoB [2026-12-14 to 2026-12-17]...
+2026-12-14 12:05:20,522 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:05:25,318 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:05:25,318 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:05:37,932 [INFO] copernicusmarine: Total size of the download: 916.12 KB.
+2026-12-14 12:05:38,042 [INFO] ingest: Merging 4 sub-datasets into raw_BoB_20261214.nc...
+2026-12-14 12:05:38,466 [INFO] ingest: Saved merged raw file: C:\Users\parth\Documents\incois-forecast\data\raw\BoB\raw_BoB_20261214.nc
+2026-12-14 12:05:38,467 [INFO] preprocess: Preprocessing raw_BoB_20261214.nc for BoB...
+2026-12-14 12:05:38,699 [INFO] preprocess: Saved daily state snapshot (T=2026-12-14): C:\Users\parth\Documents\incois-forecast\data\state\BoB\state_20261214.nc
+2026-12-14 12:05:39,918 [INFO] preprocess: Saved preprocessed NetCDF: C:\Users\parth\Documents\incois-forecast\data\preprocessed\BoB\preprocessed_BoB_20261214.nc
+2026-12-14 12:05:39,935 [INFO] features: Building inference features for BoB (preprocessed_BoB_20261214.nc)...
+2026-12-14 12:05:40,470 [INFO] features: Valid feature cells for BoB: 11718 / 19491 total (per lead T+1..T+3: [3906, 3906, 3906])
+2026-12-14 12:05:40,552 [INFO] features: Saved feature cube: C:\Users\parth\Documents\incois-forecast\data\features\BoB\features_BoB_20261214.nc
+2026-12-14 12:05:40,554 [INFO] infer: Running quantile inference for BoB (features_BoB_20261214.nc)...
+2026-12-14 12:05:42,603 [INFO] infer: Resolved 243 quantile crossings (2.07% of 11718 cells) via np.sort.
+2026-12-14 12:05:42,605 [INFO] infer:   BoB q10 log10(CHL): min=-1.1225, median=-0.8361, max=0.5991
+2026-12-14 12:05:42,605 [INFO] infer:   BoB q50 log10(CHL): min=-1.0675, median=-0.6984, max=0.7858
+2026-12-14 12:05:42,606 [INFO] infer:   BoB q90 log10(CHL): min=-0.9698, median=-0.5023, max=1.4388
+2026-12-14 12:05:42,627 [INFO] infer: Saved forecast NetCDF: C:\Users\parth\Documents\incois-forecast\data\forecasts\BoB\forecast_BoB_20261214.nc
+2026-12-14 12:05:42,630 [INFO] ingest: Pruned old raw artifact: C:\Users\parth\Documents\incois-forecast\data\raw\BoB\parts_20261209
+2026-12-14 12:05:42,632 [INFO] ingest: Pruned old raw artifact: C:\Users\parth\Documents\incois-forecast\data\raw\BoB\raw_BoB_20261209.nc
+2026-12-14 12:05:42,635 [INFO] run_daily: [BoB] Completed daily forecast: C:\Users\parth\Documents\incois-forecast\data\forecasts\BoB\forecast_BoB_20261214.nc
+2026-12-14 12:05:42,636 [INFO] ingest: Downloading thetao (thetao) for WAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:05:42,636 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:05:46,772 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:05:46,773 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:05:46,774 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:05:59,230 [INFO] copernicusmarine: Total size of the download: 970.44 KB.
+2026-12-14 12:05:59,337 [INFO] ingest: Downloading so (so) for WAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:05:59,338 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:06:04,705 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:06:04,706 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:06:04,707 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:06:17,154 [INFO] copernicusmarine: Total size of the download: 970.44 KB.
+2026-12-14 12:06:17,266 [INFO] ingest: Downloading cur (uo,vo) for WAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:06:17,266 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:06:21,278 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:06:21,279 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:06:21,280 [WARNING] copernicusmarine: Some of your subset selection [0.49, 0.5] for the depth dimension exceed the dataset coordinates [0.49402499198913574, 5727.9169921875]
+2026-12-14 12:06:53,564 [INFO] copernicusmarine: Total size of the download: 1.88 MB.
+2026-12-14 12:06:53,699 [INFO] ingest: Downloading mld (mlotst) for WAS [2026-12-14 to 2026-12-17]...
+2026-12-14 12:06:53,700 [WARNING] copernicusmarine: 'force_download' has been deprecated.
+2026-12-14 12:06:57,703 [INFO] copernicusmarine: Selected dataset version: "202406"
+2026-12-14 12:06:57,704 [INFO] copernicusmarine: Selected dataset part: "default"
+2026-12-14 12:07:17,842 [INFO] copernicusmarine: Total size of the download: 970.43 KB.
+2026-12-14 12:07:17,943 [INFO] ingest: Merging 4 sub-datasets into raw_WAS_20261214.nc...
+2026-12-14 12:07:18,367 [INFO] ingest: Saved merged raw file: C:\Users\parth\Documents\incois-forecast\data\raw\WAS\raw_WAS_20261214.nc
+2026-12-14 12:07:18,368 [INFO] preprocess: Preprocessing raw_WAS_20261214.nc for WAS...
+2026-12-14 12:07:18,639 [INFO] preprocess: Saved daily state snapshot (T=2026-12-14): C:\Users\parth\Documents\incois-forecast\data\state\WAS\state_20261214.nc
+2026-12-14 12:07:19,828 [INFO] preprocess: Saved preprocessed NetCDF: C:\Users\parth\Documents\incois-forecast\data\preprocessed\WAS\preprocessed_WAS_20261214.nc
+2026-12-14 12:07:19,844 [INFO] features: Building inference features for WAS (preprocessed_WAS_20261214.nc)...
+2026-12-14 12:07:20,404 [INFO] features: Valid feature cells for WAS: 11799 / 20655 total (per lead T+1..T+3: [3933, 3933, 3933])
+2026-12-14 12:07:20,490 [INFO] features: Saved feature cube: C:\Users\parth\Documents\incois-forecast\data\features\WAS\features_WAS_20261214.nc
+2026-12-14 12:07:20,492 [INFO] infer: Running quantile inference for WAS (features_WAS_20261214.nc)...
+2026-12-14 12:07:27,974 [INFO] infer: Resolved 17 quantile crossings (0.14% of 11799 cells) via np.sort.
+2026-12-14 12:07:27,976 [INFO] infer:   WAS q10 log10(CHL): min=-0.9648, median=-0.6670, max=0.2682
+2026-12-14 12:07:27,976 [INFO] infer:   WAS q50 log10(CHL): min=-0.9253, median=-0.5500, max=0.6182
+2026-12-14 12:07:27,976 [INFO] infer:   WAS q90 log10(CHL): min=-0.8248, median=-0.3147, max=1.0356
+2026-12-14 12:07:27,997 [INFO] infer: Saved forecast NetCDF: C:\Users\parth\Documents\incois-forecast\data\forecasts\WAS\forecast_WAS_20261214.nc
+2026-12-14 12:07:27,999 [INFO] ingest: Pruned old raw artifact: C:\Users\parth\Documents\incois-forecast\data\raw\WAS\parts_20261209
+2026-12-14 12:07:28,001 [INFO] ingest: Pruned old raw artifact: C:\Users\parth\Documents\incois-forecast\data\raw\WAS\raw_WAS_20261209.nc
+2026-12-14 12:07:28,002 [INFO] run_daily: [WAS] Completed daily forecast: C:\Users\parth\Documents\incois-forecast\data\forecasts\WAS\forecast_WAS_20261214.nc
+2026-12-14 12:07:28,002 [INFO] run_daily: All regions completed successfully.
