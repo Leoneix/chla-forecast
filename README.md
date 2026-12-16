@@ -69,8 +69,3 @@ Create a daily task in Windows Task Scheduler to run `schedule_daily.bat` at **1
 3. Replace `C:\path\to\chla-forecast` with the repository's actual path. Make sure Windows is using IST, or set the task time to the equivalent local time.
 4. Run the task under the same Windows account used for `copernicusmarine login`, so the scheduled run can access the saved credentials.
 
-If using Conda, find the `chla-forecast` path with `conda env list`, then set the variable from PowerShell (replace the example path):
-
-```powershell
-setx INCOIS_PYTHON "C:\path\to\envs\chla-forecast\python.exe"
-```
