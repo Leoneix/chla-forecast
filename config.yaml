@@ -31,9 +31,9 @@ regions:
     grid_step: 0.25
     regrid_method: "linear"
     models:
-      q10: "lgbm_q10_final_arabian.pkl"
-      q50: "lgbm_q50_final_arabian.pkl"
-      q90: "lgbm_q90_final_arabian.pkl"
+      q10: "lgbm_q10_final_eas.pkl"
+      q50: "lgbm_q50_final_eas.pkl"
+      q90: "lgbm_q90_final_eas.pkl"
   BoB:
     bbox: { lon_min: 78.0, lon_max: 100.0, lat_min: 5.0, lat_max: 23.0 }
     feature_scaling:
@@ -47,9 +47,9 @@ regions:
     grid_step: 0.25
     regrid_method: "linear"
     models:
-      q10: "lgbm_q10_final_arabian.pkl"
+      q10: "lgbm_q10_final_bob.pkl"
       q50: "lgbm_q50_final_bob.pkl"
-      q90: "lgbm_q90_final_arabian.pkl"
+      q90: "lgbm_q90_final_bob.pkl"
   WAS:
     bbox: { lon_min: 45.0, lon_max: 65.0, lat_min: 5.0, lat_max: 26.0 }
     feature_scaling:
@@ -63,6 +63,6 @@ regions:
     grid_step: 0.25
     regrid_method: "linear"
     models:
-      q10: "lgbm_q10_final_arabian.pkl"
-      q50: "lgbm_q50_final_arabian.pkl"
-      q90: "lgbm_q90_final_arabian.pkl"
+      q10: "lgbm_q10_final_was.pkl"
+      q50: "lgbm_q50_final_was.pkl"
+      q90: "lgbm_q90_final_was.pkl"
