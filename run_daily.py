@@ -3,7 +3,7 @@ from __future__ import annotations
 import argparse
 import logging
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, time as wall_time, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -14,6 +14,19 @@ from src.features import build_features_region
 from src.infer import infer_region
 from src.ingest import ingest_region, prune_raw_files
 from src.preprocess import preprocess_region, prune_state_files
+
+IST = timezone(timedelta(hours=5, minutes=30), name="IST")
+DAILY_RUN_TIME_IST = wall_time(hour=17, minute=32)
+
+
+def _ensure_daily_run_time(now: datetime | None = None) -> None:
+    """Prevent daily pipeline runs before 17:32 IST."""
+    current_time = datetime.now(IST) if now is None else now.astimezone(IST)
+    if current_time.time() < DAILY_RUN_TIME_IST:
+        raise RuntimeError(
+            "The daily pipeline cannot run before 17:32 IST "
+            f"(current time: {current_time:%Y-%m-%d %H:%M:%S %Z})."
+        )
 
 
 def _configure_logging(log_path: Path) -> logging.Logger:
@@ -218,6 +231,12 @@ def main() -> int:
         help="Days to retain raw downloads before pruning (<=0 to disable)",
     )
     args = parser.parse_args()
+
+    try:
+        _ensure_daily_run_time()
+    except RuntimeError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
 
     # Validate date format early
     datetime.strptime(args.date, "%Y-%m-%d")
