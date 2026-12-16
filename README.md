@@ -17,6 +17,13 @@ Open a terminal inside the project directory and install the required Python pac
 pip install -r requirements.txt
 ```
 
+Alternatively, create and activate the Conda environment:
+
+```bash
+conda env create -f environment.yml
+conda activate chla-forecast
+```
+
 ### 3. Configure Copernicus Marine Credentials
 In the same terminal session, log in to your Copernicus Marine account:
 
