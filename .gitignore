@@ -1,0 +1,22 @@
+# Generated forecast data and logs
+/data/
+/logs/
+*.tmp.nc
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode
+# OS files
+.DS_Store
+Thumbs.db
